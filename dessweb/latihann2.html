@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highlight Paragraf PTIK</title>
+    <style>
+        .highlight {
+            color: red;
+            background: yellow;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Profil PTIK</h2>
+
+<p id="teks">
+    PTIK FKIP UNS adalah lembaga pendidikan yang menghasilkan tenaga pendidikan unggul, 
+    tangguh dan cerdas. PTIK merupakan program studi yang akan menghasilkan lulusan 
+    yang diprioritaskan untuk mengajar pada program kejuruan/vokasional.
+</p>
+
+<button onclick="ubah()">Highlight / Unhighlight</button>
+
+<script>
+    function ubah(){
+        let paragraf = document.getElementById("teks");
+        paragraf.classList.toggle("highlight");
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tabs jQuery UI</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.0/themes/base/jquery-ui.css">
+
+    <script>
+        $(function(){
+            $("#tabs").tabs();
+        });
+    </script>
+</head>
+<body>
+
+<div id="tabs">
+  <ul>
+    <li><a href="#t1">Tab 1</a></li>
+    <li><a href="#t2">Tab 2</a></li>
+    <li><a href="#t3">Tab 3</a></li>
+  </ul>
+
+  <div id="t1">Ini Tab Pertama</div>
+  <div id="t2">Ini Tab Kedua</div>
+  <div id="t3">Ini Tab Ketiga</div>
+</div>
+
+</body>
+</html>

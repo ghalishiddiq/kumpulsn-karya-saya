@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kalkulator Sederhana</title>
+</head>
+<body>
+    <h2>Kalkulator Sederhana</h2>
+
+    <input type="number" id="angka1" placeholder="Masukkan angka pertama">
+    <br><br>
+    <input type="number" id="angka2" placeholder="Masukkan angka kedua">
+    <br><br>
+
+    <button onclick="jumlah()">Jumlah</button>
+    <button onclick="kurang()">Kurang</button>
+    <button onclick="kali()">Kali</button>
+    <button onclick="bagi()">Bagi</button>
+
+    <h3>Hasil: <span id="hasil">-</span></h3>
+
+<script>
+    function jumlah(){
+        let a = parseFloat(document.getElementById('angka1').value);
+        let b = parseFloat(document.getElementById('angka2').value);
+        document.getElementById('hasil').innerHTML = a + b;
+    }
+    function kurang(){
+        let a = parseFloat(document.getElementById('angka1').value);
+        let b = parseFloat(document.getElementById('angka2').value);
+        document.getElementById('hasil').innerHTML = a - b;
+    }
+    function kali(){
+        let a = parseFloat(document.getElementById('angka1').value);
+        let b = parseFloat(document.getElementById('angka2').value);
+        document.getElementById('hasil').innerHTML = a * b;
+    }
+    function bagi(){
+        let a = parseFloat(document.getElementById('angka1').value);
+        let b = parseFloat(document.getElementById('angka2').value);
+        if(b === 0){
+            alert("Tidak bisa membagi dengan nol!");
+        } else {
+            document.getElementById('hasil').innerHTML = a / b;
+        }
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jam dengan jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            function clock(){
+                let waktu = new Date();
+                $("#jam").text(waktu.toLocaleTimeString());
+            }
+            setInterval(clock, 1000);
+        });
+    </script>
+</head>
+<body>
+    <h2>Jam Digital</h2>
+    <h1 id="jam"></h1>
+</body>
+</html>

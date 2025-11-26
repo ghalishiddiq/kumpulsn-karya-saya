@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latihan 2B</title>
+<style>
+    body{
+        font-family: Arial;
+        margin: 0;
+        padding: 0;
+    }
+    .container{
+        width: 90%;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .box{
+        background: #e67e22;
+        color: white;
+        padding: 30px;
+        margin: 10px;
+        flex: 1 1 30%;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    /* Tablet */
+    @media only screen and (max-width: 768px){
+        .box{
+            flex: 1 1 45%;
+        }
+    }
+
+    /* Smartphone */
+    @media only screen and (max-width: 480px){
+        .box{
+            flex: 1 1 100%;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+</body>
+</html>

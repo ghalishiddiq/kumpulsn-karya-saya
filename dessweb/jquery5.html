@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dialog jQuery UI</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.0/themes/base/jquery-ui.css">
+
+    <script>
+        $(function(){
+            $("#dialog").dialog({ autoOpen:false });
+            $("#openBtn").click(function(){
+                $("#dialog").dialog("open");
+            });
+        });
+    </script>
+</head>
+<body>
+
+<button id="openBtn">klik saya</button>
+
+<div id="dialog" title="Halo!">
+    <p>Ini dialog dengan jQuery UI.</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 1B</title>
+
+    <style>
+        #logo{
+            width: 120px;
+            display: none; /* default tidak tampil */
+        }
+
+        /* Muncul jika layar besar (desktop) */
+        @media only screen and (min-width: 1024px){
+            #logo{
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Logo hanya terlihat di layar besar</h2>
+    <img src="deswebb/logouns.png" id="logo" alt="Logo UNS">
+</body>
+</html>

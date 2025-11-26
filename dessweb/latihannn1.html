@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Jam START/STOP</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+$(document).ready(function(){
+    let timer = null;
+
+    function format(num){
+        return num < 10 ? "0"+num : num;
+    }
+
+    function updateClock(){
+        let w = new Date();
+        $("#jam").text(
+            format(w.getHours()) + ":" +
+            format(w.getMinutes()) + ":" +
+            format(w.getSeconds())
+        );
+    }
+
+    $("#start").click(function(){
+        if(timer == null){
+            timer = setInterval(updateClock, 1000);
+        }
+    });
+
+    $("#stop").click(function(){
+        clearInterval(timer);
+        timer = null;
+    });
+});
+</script>
+</head>
+
+<body>
+<h2>Jam Digital Start/Stop</h2>
+<h1 id="jam">00:00:00</h1>
+<button id="start">START</button>
+<button id="stop">STOP</button>
+</body>
+</html>
+

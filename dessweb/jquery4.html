@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Autocomplete</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.0/themes/base/jquery-ui.css">
+
+    <script>
+        $(function(){
+            var data = ["HTML","CSS","JavaScript","Python","Java","PHP","jQuery"];
+            $("#input").autocomplete({ source: data });
+        });
+    </script>
+</head>
+<body>
+
+<h3>Cari bahasa pemrograman:</h3>
+<input type="text" id="input">
+
+</body>
+</html>

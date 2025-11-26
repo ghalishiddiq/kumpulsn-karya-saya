@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Praktikum Z-index</title>
+    <style>
+            .container {
+                position: relative;
+                width: 600px;
+                height: 300px;
+                border: 1px solid #00bcd4;
+                margin: 30px auto;
+            }
+            #layerc {
+                position: absolute;
+                top: 20px;
+                left: 20px;
+                height: 200px;
+                width: 400px;
+                background: red;
+                z-index: 1:
+            }
+            #layerb {
+                position: absolute;
+                top: 80px;
+                left: 40px;
+                height: 150px;
+                width: 300px;
+                background: lightblue;
+                z-index: 2;
+            } 
+            #layera {
+                position: absolute;
+                top: 40px;
+                left: 120px;
+                height: 200px;
+                width: 200px;
+                background: yellow;
+                z-index: 3;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="layerc">layer C</div>
+        <div id="layerb">layer B</div>
+        <div id="layera">layer A</div>
+    </div>
+</body>
+</html>
